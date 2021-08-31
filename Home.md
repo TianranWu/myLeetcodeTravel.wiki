@@ -2,7 +2,7 @@ Welcome to the myLeetcodeTravel wiki!
 
 ## My Notes
 
-### 差分数组&前缀和
+### [差分数组 & 前缀和](https://github.com/TianranWu/myLeetcodeTravel/wiki/Prefixarray)
 
 ### 双指针
 
