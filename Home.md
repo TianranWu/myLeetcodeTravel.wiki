@@ -4,7 +4,7 @@ Welcome to the myLeetcodeTravel wiki!
 
 ### 双指针
 
-### 动态规划专题
+### [动态规划专题](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP)
 
 
 
