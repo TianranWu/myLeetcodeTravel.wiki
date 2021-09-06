@@ -6,7 +6,7 @@ Welcome to the myLeetcodeTravel wiki!
 
 ### [动态规划专题](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP)
 
-### [BackTrace](https://github.com/TianranWu/myLeetcodeTravel/wiki/BackTrace)
+### [BackTrack](https://github.com/TianranWu/myLeetcodeTravel/wiki/BackTrack)
 
 ### [Sliding Window](https://github.com/TianranWu/myLeetcodeTravel/wiki/SlidingWindow)
 
