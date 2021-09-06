@@ -11,5 +11,5 @@ Also, we need a hash structure (for example `set()` in `Python`) to ensure the n
 
 #### Complexity:
 
-As both the front pointer and the back pointer go through the whole string, the time complexity would be: $ O(N) $ with $N$ the length of the string. 
+As both the front pointer and the back pointer go through the whole string, the time complexity would be: $O(N)$ with $N$ the length of the string. 
 
