@@ -5,9 +5,9 @@ So, there is always a sliding window from the start position to the end position
 
 Let us use two pointers to represent the window. one is the left margin and the other the right margin (start and the end respectively).
 
-In each step, we need to continuously make the front pointer go down the string, and make the back pointer also go down and make sure there is no overlapping inside the substring. When this step is finished, we check the current window size and compare it to the existed maximum size. Update the maximum if the current size is bigger.
+In each step, we need to continuously make the front pointer go down the string, and make the back pointer also go down and make sure there is no repeating inside the substring. When this step is finished, we check the current window size and compare it to the existed maximum size. Update the maximum if the current size is bigger.
 
-Also, we need a hash structure (for example `set()` in `Python`) to ensure the non-overlapping property. When the front pointer goes down, we remove one char from the hash. When the back pointer goes down, we add one char into it.
+Also, we need a hash structure (for example `set()` in `Python`) to ensure the non-repeating property. When the front pointer goes down, we remove one char from the hash. When the back pointer goes down, we add one char into it.
 
 Complexity:
 
