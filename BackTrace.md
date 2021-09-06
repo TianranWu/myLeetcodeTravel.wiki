@@ -1,3 +1,19 @@
 回溯法：一种通过探索所有可能的候选解来找出所有的解的算法。如果候选解被确认不是一个解（或者至少不是最后一个解），回溯算法会通过在上一步进行一些变化抛弃该解，即回溯并且再次尝试。
 
+回溯要明确**DFS的三个要素**，以及**剪枝**这两个部分。
+
 [LC17. Phone number](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC17.%20PhoneNumber.py)
+
+[LC22. Generate Parentheses](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC22.%20Generate%20Parentheses.py)
+
+DFS部分：
+
+- 状态：括号不断叠加后的字符串，可能需要参量辅助记录有几个左括号，几个右括号
+- 子状态：每一层的可选状态，两个，左括号，右括号
+- 结束态：左括号用完，右括号用完
+
+
+剪枝部分：
+
+- 添加右括号不得超过左括号的数目
+- 左括号最多只有n个
