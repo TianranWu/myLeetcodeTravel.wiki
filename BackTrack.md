@@ -2,9 +2,11 @@
 
 回溯要明确**DFS的三个要素**，以及**剪枝**这两个部分。
 
-[LC17. Phone number](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC17.%20PhoneNumber.py)
+### LC17. Phone number 
+[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC17.%20PhoneNumber.py)
 
-[LC22. Generate Parentheses](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC22.%20Generate%20Parentheses.py)
+### LC22. Generate Parentheses
+[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC22.%20Generate%20Parentheses.py)
 
 DFS部分：
 
