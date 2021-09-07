@@ -1,7 +1,6 @@
 
-## 差分数组&前缀和
 
-LC1109 航班预定问题
+### LC1109 航班预定问题 [[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC1109.%20CorporateFlightBookings.py)
 
 
 
