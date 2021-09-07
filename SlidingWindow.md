@@ -1,4 +1,5 @@
-### LC.3 Longest Substring Without Repeating Characters [[Leetcode]](https://leetcode-cn.com/problems/longest-substring-without-repeating-characters/) [[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BToo%20slow%5D%20LC-3.%20Longest%20Substring%20Without%20Repeating%20Characters.ipynb)
+### LC.3 Longest Substring Without Repeating Characters 
+[[Leetcode]](https://leetcode-cn.com/problems/longest-substring-without-repeating-characters/) [[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BToo%20slow%5D%20LC-3.%20Longest%20Substring%20Without%20Repeating%20Characters.ipynb)
 
 Findings first: if you increase the start position, then the end position of the output will also increase!
 So, there is always a sliding window from the start position to the end position.
