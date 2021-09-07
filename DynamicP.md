@@ -1,17 +1,17 @@
 动态规划专题
 
-#### [5. Longest Palindromic Substring](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
-    or 中心扩散方法，分类讨论：单数回文和双数回文——扩散中心不同
+#### LC[5. Longest Palindromic Substring](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
+    中心扩散方法，分类讨论：单数回文和双数回文——扩散中心不同
     
 
-#### LC 11
+#### LC11
     动态规划以及优化速度的方法（把比较和计算复用起来，放到后面去，每次循环都省一次计算）
 
-#### 516. Longest Palindromic Subsequence
+#### LC516. Longest Palindromic Subsequence
     单个字符串的dp，顺序一定要记得i从最大len递降，j从i递增。
 
-#### 664. Strange Printer
-#### 1035. 不相交的线
+#### LC664. Strange Printer
+#### LC1035. 不相交的线
 
     和1143相同，本质都是球最长公共子序列。
 
