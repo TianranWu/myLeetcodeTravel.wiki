@@ -2,7 +2,7 @@ Welcome to the myLeetcodeTravel wiki!
 
 ### [Prefix Difference Array](https://github.com/TianranWu/myLeetcodeTravel/wiki/Prefixarray)
 
-### [双指针](https://github.com/TianranWu/myLeetcodeTravel/wiki/TwoPointer)
+### [Two Pointers](https://github.com/TianranWu/myLeetcodeTravel/wiki/TwoPointer)
 
 ### [Dynamic Programming](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP)
 
