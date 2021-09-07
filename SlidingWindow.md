@@ -10,7 +10,7 @@ In each step, we need to continuously make the front pointer go down the string,
 
 Also, we need a hash structure (for example `set()` in `Python`) to ensure the non-repeating property. When the front pointer goes down, we remove one char from the hash. When the back pointer goes down, we add one char into it.
 
-#### Complexity:
+**Complexity:**
 
 As both the front pointer and the back pointer go through the whole string, the time complexity would be: $O(N)$ with $N$ the length of the string. 
 
