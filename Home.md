@@ -4,7 +4,7 @@ Welcome to the myLeetcodeTravel wiki!
 
 ### [双指针](https://github.com/TianranWu/myLeetcodeTravel/wiki/TwoPointer)
 
-### [动态规划专题](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP)
+### [Dynamic Programming](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP)
 
 ### [BackTrack](https://github.com/TianranWu/myLeetcodeTravel/wiki/BackTrack)
 
