@@ -1,7 +1,7 @@
 动态规划专题
 
-#### LC[5. Longest Palindromic Substring](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
-    中心扩散方法，分类讨论：单数回文和双数回文——扩散中心不同
+#### LC5. [Longest Palindromic Substring](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
+     **Every char in the string can be the centre**, so we go through every char. Since the length of the palindromic can be odd or even, we need to discuss the two cases for each centre. 
     
 
 #### LC11
