@@ -1,5 +1,9 @@
 Welcome to the myLeetcodeTravel wiki!
 
+We provide different algorithms here. With each, you can see relevant leetcode examples, with solutions (by me, or by the official solutions).
+
+Enjoy your travel here.
+
 ### [Prefix Difference Array](https://github.com/TianranWu/myLeetcodeTravel/wiki/Prefixarray)
 
 ### [Two Pointers](https://github.com/TianranWu/myLeetcodeTravel/wiki/TwoPointer)
