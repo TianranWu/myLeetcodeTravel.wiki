@@ -1,7 +1,7 @@
 动态规划专题
 
-#### 5. 最大子回文串
-    中心扩散方法，分类讨论：单数回文和双数回文——扩散中心不同
+#### 5. [最大子回文串] (https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
+    or 中心扩散方法，分类讨论：单数回文和双数回文——扩散中心不同
     
 
 #### LC 11
