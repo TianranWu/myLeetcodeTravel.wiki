@@ -14,5 +14,6 @@ Enjoy your travel here :)
 
 ### [Sliding Window](https://github.com/TianranWu/myLeetcodeTravel/wiki/SlidingWindow)
 
+### [Stack](https://github.com/TianranWu/myLeetcodeTravel/wiki/Stack)
 
 
