@@ -10,6 +10,7 @@
 
 ### LC32. Longest Valid Parentheses
 [[Leetcode](https://leetcode-cn.com/problems/longest-valid-parentheses/)]
+
     dp[i] is the length of the LVP which **ends** with s[i].
 
 ### LC516. Longest Palindromic Subsequence
