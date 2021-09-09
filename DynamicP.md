@@ -9,6 +9,7 @@
     动态规划以及优化速度的方法（把比较和计算复用起来，放到后面去，每次循环都省一次计算）
 
 ### LC32. Longest Valid Parentheses
+[[Leetcode](https://leetcode-cn.com/problems/longest-valid-parentheses/)]
     dp[i] is the length of the LVP which **ends** with s[i].
 
 ### LC516. Longest Palindromic Subsequence
