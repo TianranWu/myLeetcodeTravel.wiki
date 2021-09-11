@@ -1,0 +1,2 @@
+### LC94. Binary Tree Inorder Traversal
+[[Leetcode](https://leetcode-cn.com/problems/binary-tree-inorder-traversal/)] [[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC94.%20Binary%20Tree%20Inorder%20Traversal.py)
