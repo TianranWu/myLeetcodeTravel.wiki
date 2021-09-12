@@ -13,5 +13,7 @@ LC100: Compare every node1.right with node2.right, node1.left with node2.left.
 
 LC101: Compare every right.left with left.right, ....
 
+Useful tips: `node1 is node2` is almost the same as `node1 == node2 == None`.
+
 
 
