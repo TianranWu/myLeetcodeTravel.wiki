@@ -8,6 +8,7 @@ Be careful for the **Order** and the left/right Null node.
 
 ### LC101. Symmetric Tree
 [[Leetcode](https://leetcode-cn.com/problems/symmetric-tree/)]  [[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC101.%20Symmetric%20Tree.py)]
+Compare every right.left with left.right, 
 
 
 
