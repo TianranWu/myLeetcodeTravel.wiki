@@ -29,7 +29,7 @@ def intToRoman(self, num: int) -> str:
         
     return res
 ```
-### LC14. Llongest common prefix
+### LC14. Longest common prefix
 
 Use python property: strings can be compared using ASCII. Just compare `max(string)` with `min(string)`.
 
