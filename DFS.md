@@ -8,7 +8,9 @@ Be careful for the **Order** and the left/right Null node.
 
 ### LC100,101. Same Tree,Symmetric Tree
 [[Leetcode](https://leetcode-cn.com/problems/symmetric-tree/)]  [[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC101.%20Symmetric%20Tree.py)]
+
 LC100: Compare every node1.right with node2.right, node1.left with node2.left.
+
 LC101: Compare every right.left with left.right, ....
 
 
