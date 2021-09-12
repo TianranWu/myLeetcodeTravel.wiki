@@ -2,7 +2,6 @@
 
 - Note: The trick is that the last letter is always added. Except the last one, if one letter is less than its latter one, this letter is subtracted.
 ```python
-class Solution:
 # @param {string} s
 # @return {integer}
 def romanToInt(self, s):
