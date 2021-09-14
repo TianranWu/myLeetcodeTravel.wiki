@@ -19,3 +19,17 @@ DFS部分：
 
 - 添加右括号不得超过左括号的数目
 - 左括号最多只有n个
+
+
+### LC56. Permutations
+[[Leetcode](https://leetcode.com/problems/permutations/)]
+
+DFS Part:
+
+- State: 
+- Substate: in every layer we have `len(nums)` choices
+- End: Length of the result equals `len(nums)`
+
+Prune Part:
+
+- The newly added number should not be overlapping with the existed number in `result`
