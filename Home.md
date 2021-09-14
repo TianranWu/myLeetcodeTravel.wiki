@@ -16,9 +16,9 @@ Enjoy your travel here :)
 
 ### [Stack](https://github.com/TianranWu/myLeetcodeTravel/wiki/Stack)
 
-### [DFS]()
+### [DFS](https://github.com/TianranWu/myLeetcodeTravel/wiki/DFS)
 
-### [String]()
+### [String](https://github.com/TianranWu/myLeetcodeTravel/wiki/String)
 
 ### [Some Tricks]()
 
