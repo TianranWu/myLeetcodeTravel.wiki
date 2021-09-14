@@ -26,7 +26,7 @@ DFS部分：
 
 DFS Part:
 
-- State: 
+- State: A list `result`, which records the already added number
 - Substate: in every layer we have `len(nums)` choices
 - End: Length of the result equals `len(nums)`
 
