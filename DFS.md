@@ -1,4 +1,6 @@
 ## Construct Binary Tree
+
+    首先要知道一个结论，前序/后序+中序序列可以唯一确定一棵二叉树，所以自然而然可以用来建树。
 ### LC.105
 [[Leetcode]](https://leetcode-cn.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 
