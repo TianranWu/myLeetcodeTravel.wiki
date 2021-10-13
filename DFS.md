@@ -5,6 +5,7 @@
 ### LC1008.
 [[Leetcode]](https://leetcode-cn.com/problems/construct-binary-search-tree-from-preorder-traversal/)
 
+## Operate on the Trees
 ### LC94. Binary Tree Inorder Traversal
 [[Leetcode](https://leetcode-cn.com/problems/binary-tree-inorder-traversal/)]  [[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC94.%20Binary%20Tree%20Inorder%20Traversal.py)
 
