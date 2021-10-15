@@ -1,3 +1,14 @@
+## Stock Problems
+
+### LC309. Best Time to Buy and Sell Stock with Cooldown
+[https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/]
+- Tips: State machine
+
+
+
+## Others
+
+
 ### LC5. Longest Palindromic Substring 
 
 [[Leetcode]](https://leetcode-cn.com/problems/longest-palindromic-substring/solution/zui-chang-hui-wen-zi-chuan-by-leetcode-solution/)[[My solution]](https://github.com/TianranWu/myLeetcodeTravel/blob/main/%5BNeed%20to%20Review%5D%20LC5.%20Longest%20palindromic%20string.ipynb)
