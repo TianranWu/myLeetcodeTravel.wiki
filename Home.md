@@ -18,6 +18,8 @@ Enjoy your travel here :)
 
 ### [DFS](https://github.com/TianranWu/myLeetcodeTravel/wiki/DFS)
 
+### [BFS](https://github.com/TianranWu/myLeetcodeTravel/wiki/BFS)
+
 ### [String](https://github.com/TianranWu/myLeetcodeTravel/wiki/String)
 
 ### [Some Tricks]()
