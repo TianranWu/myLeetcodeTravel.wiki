@@ -35,6 +35,7 @@ Prune Part:
 - The newly added number should not be overlapping with the existed number in `result`
 
 ### LC638. Shopping Offers
+[[Leetcode](https://leetcode.com/submissions/detail/576296561/)] [[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC638.%20Shopping%20Offers.py)]
 - n items to sell, each has a `price`. 
 - `special` sale
 - total `needs`
