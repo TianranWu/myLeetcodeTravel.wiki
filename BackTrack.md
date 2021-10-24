@@ -33,3 +33,12 @@ DFS Part:
 Prune Part:
 
 - The newly added number should not be overlapping with the existed number in `result`
+
+### LC638. Shopping Offers
+- n items to sell, each has a `price`. 
+- `special` sale
+- total `needs`
+
+Hint:
+- The sale is cheaper? Or it is a fake SALE? Check and filter it! 
+- For every special sale list, if we actually use it, then we will have an updated needs `new_needs`, and the price will also be updated like: `min_price = min(dfs(new_needs) + cur_special_sale_price, min_price)`
