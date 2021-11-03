@@ -2,7 +2,7 @@ LC34. Find First and Last Position of Element in Sorted Array
 
 同一个二分函数可以找出第一个大于等于x的值，也可以找出第一个大于x的值
 
-```
+``` python
  while left < right:
                 # print(left,right, mid)
     mid = (left + right) // 2
