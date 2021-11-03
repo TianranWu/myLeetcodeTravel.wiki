@@ -1,5 +1,6 @@
 LC34. Find First and Last Position of Element in Sorted Array
-做了34， 同一个二分函数可以找出第一个小于x的值，也可以找出第一个大于x的值，神奇米达
+
+同一个二分函数可以找出第一个大于等于x的值，也可以找出第一个大于x的值
 
 ```
  while left < right:
