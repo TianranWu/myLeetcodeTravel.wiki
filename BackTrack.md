@@ -47,3 +47,7 @@ Hint:
 LC129. Sum root to leaf numbers
 
 我最开始用列表把数字存起来的。但是列表转int有点不好转，费时间还。一看别人，好家伙，人家都是直接10*之前数字+当前数字
+
+131. Palindrome Partitioning [Leetcode][[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC131.%20Palindrome%20Partitioning.py)]
+You have to use DP and backtrack. Dp is to remember whether `s[start+1, end-1]` is Palindrome. If it is, then plus a `s[start] == s[end]` you will get another Palindrome. Be careful when the length is `<=2`.
+
