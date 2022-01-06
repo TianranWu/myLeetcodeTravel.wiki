@@ -28,7 +28,7 @@ def levelOrder(self, root: TreeNode) -> List[List[int]]:
     que = deque([root])
 
     while que:
-        size = len(que)
+        size = len(que) # 这里要注意，因为下面又要进队又要出队，所以记录下size，只处理队里前size个（原本就有的元素）即可。新进元素不在本次进行操作。
         result = []
         for _ in range(size):
             cur = que.popleft()
