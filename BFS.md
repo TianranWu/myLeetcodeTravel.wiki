@@ -9,10 +9,28 @@
 
 可以用动态规划或者BFS。
 
-动态规划：
+##### 动态规划：
 
 时间复杂度：O(\sqrt(n)n)
 
-BFS：
+##### BFS：
 
 快。把12想成中心节点，进栈，遍历栈，每次处理都使栈内数值减去所有平方数（小于零的放弃），depth+1，更新栈。看减去这个过程中，有无结果为0的。就可以返回depth了。
+
+##### 贪心算法:
+
+每个数字都贪心地尝试“自己就是平方数吗？是2个平方数的和吗？是3个平方数的和吗？...”这样比BFS的全面搜索要快很多。而且因为存在数学定理“[四平方和定理](https://baike.baidu.com/item/%E5%9B%9B%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86)”，问题规模变得很小。
+
+```
+ps = set([i * i for i in range(1, int(n**0.5)+1)])
+def divisible(n, count):
+    if count == 1: return n in ps
+    for p in ps:
+        if divisible(n-p, count-1):
+            return True
+    return False
+
+for count in range(1, n+1):
+    if divisible(n, count):
+        return count
+```
