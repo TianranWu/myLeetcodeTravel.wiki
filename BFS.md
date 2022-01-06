@@ -17,6 +17,32 @@ while len(stack) != 0:
 
 ![二叉树层序遍历](https://tva1.sinaimg.cn/large/008eGmZEly1gnad5itmk8g30iw0cqe83.gif)
 
+``` python
+def levelOrder(self, root: TreeNode) -> List[List[int]]:
+    if root is None:
+        return []
+
+    results = []
+
+    from collections import deque
+    que = deque([root])
+
+    while que:
+        size = len(que)
+        result = []
+        for _ in range(size):
+            cur = que.popleft()
+            result.append(cur.val)
+            
+            if cur.left:
+                que.append(cur.left)
+            if cur.right:
+                que.append(cur.right)
+
+        results.append(result)
+    return results
+```
+
 ### LC279. Perfect Squares
 [[Leetcode](https://leetcode.com/problems/perfect-squares/)]
 
