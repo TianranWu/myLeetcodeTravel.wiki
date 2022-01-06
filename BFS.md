@@ -1,3 +1,22 @@
+# BFS
+
+``` python
+while len(stack) != 0:
+    for node in stack:
+        for value in branches:
+             if SOMETHING1:
+                  nq.add(SOMETHING2)
+                        
+    stack = nq
+    nq = set()
+```
+
+## 二叉树的层级优先遍历
+
+构造辅助que，que.pop()同时push every neighbor in que，直到nothing in que。
+
+![二叉树层序遍历](https://tva1.sinaimg.cn/large/008eGmZEly1gnad5itmk8g30iw0cqe83.gif)
+
 ### LC279. Perfect Squares
 [[Leetcode](https://leetcode.com/problems/perfect-squares/)]
 
