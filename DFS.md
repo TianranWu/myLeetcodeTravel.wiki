@@ -25,5 +25,47 @@ LC101: Compare every right.left with left.right, ....
 
 Useful tips: `node1 is node2` is almost the same as `node1 == node2 == None`.
 
+ALL PATHS
+
+257. Binary Tree Paths
+
+113. Path Sum II
+
+1022. Sum of Root To Leaf Binary Numbers
+
+打印paths。
+
+``` python
+        reses = []
+        def dfs(node, s):
+            if node is None:
+                return True
+            
+            s.append(node.val)
+            left = dfs(node.left, s[:])
+            right = dfs(node.right, s[:])
+            if not node.left and not node.right: # 这里一定要包进去append和pop的逻辑里
+                reses.append(s[:])
+            s.pop()
+            
+        dfs(root, [])
+     
+        return reses
+```
+
+但是本体用字符串就**不需要pop**。
+
+```python
+        def dfs(node, res):
+            if not node:
+                return True
+            else:
+                res = res + str(node.val) 
+                left = dfs(node.left, res + '->')
+                right = dfs(node.right, res +'->')
+                # print(res)
+                if left and right:
+                    reses.append(res)
+```
 
 
