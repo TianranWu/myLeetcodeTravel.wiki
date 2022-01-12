@@ -19,19 +19,19 @@ Be careful for the **Order** and the left/right Null node.
 ### LC100,101. Same Tree,Symmetric Tree
 [[Leetcode](https://leetcode-cn.com/problems/symmetric-tree/)]  [[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC101.%20Symmetric%20Tree.py)]
 
-LC100: Compare every node1.right with node2.right, node1.left with node2.left.
+### LC100: Compare every node1.right with node2.right, node1.left with node2.left.
 
-LC101: Compare every right.left with left.right, ....
+### LC101: Compare every right.left with left.right, ....
 
 Useful tips: `node1 is node2` is almost the same as `node1 == node2 == None`.
 
-ALL PATHS
+## ALL PATHS
 
-257. Binary Tree Paths
+### 257. Binary Tree Paths
 
-113. Path Sum II
+### 113. Path Sum II
 
-1022. Sum of Root To Leaf Binary Numbers
+### 1022. Sum of Root To Leaf Binary Numbers
 
 打印paths。
 
@@ -53,7 +53,7 @@ ALL PATHS
         return reses
 ```
 
-但是本体用字符串就**不需要pop**。
+但是here用字符串就**不需要pop**。
 
 ```python
         def dfs(node, res):
