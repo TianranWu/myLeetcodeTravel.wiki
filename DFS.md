@@ -154,7 +154,9 @@ def findMode(self, root: Optional[TreeNode]) -> List[int]:
     return result
 ```
 
-### LC Insert into a BST
+### LC701 Insert into a BST
+
+[Leetcode](https://leetcode.com/problems/insert-into-a-binary-search-tree/)
 
 dfs内部返回值的统一！！！返回`node`，下面也要返回`node`.
 
