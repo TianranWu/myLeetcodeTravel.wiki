@@ -74,3 +74,33 @@ Useful tips: `node1 is node2` is almost the same as `node1 == node2 == None`.
 ```
 
 
+##Binary Search Tree
+
+### LC530. Min Absolute Difference Between Neighbor Nodes
+[[Leetcode](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)]
+Here `pre` is given value inside the `in-order` function, so errors will raise.
+
+Solutions: 
+1. `nonlocal` inside the function (must be pre-difined out!!!)
+2. `pre` -> `self.pre`
+
+``` python
+def getMinimumDifference(self, root: Optional[TreeNode]) -> int:
+        pre = None
+        result = float('inf')
+        def in_order(node):
+            nonlocal pre
+            nonlocal result
+            if node is None:
+                return
+            else:
+                in_order(node.left)
+                # print(node.val)
+                if pre != None:
+                    result = min(result, abs(node.val-pre))
+                pre = node.val
+                in_order(node.right)
+                
+        in_order(root)
+        return result
+```
