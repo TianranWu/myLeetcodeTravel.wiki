@@ -78,6 +78,7 @@ Useful tips: `node1 is node2` is almost the same as `node1 == node2 == None`.
 
 ### LC530. Min Absolute Difference Between Neighbor Nodes
 [[Leetcode](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)]
+
 Here `pre` is given value inside the `in-order` function, so errors will raise.
 
 Solutions: 
@@ -103,4 +104,52 @@ def getMinimumDifference(self, root: Optional[TreeNode]) -> int:
                 
         in_order(root)
         return result
+```
+
+### LC501. Fine Model in BST
+When it comes to BST, we use in-order traversal.
+
+There could be several model of a same maxcount. So every time when we update the maxcount, the previous `result` list should be `clear()`ed.
+ 
+```python
+def findMode(self, root: Optional[TreeNode]) -> List[int]:
+
+    maxcount = 1
+    count = 1
+    pre = None
+    result = []
+
+    def inorder(node):
+        nonlocal pre
+        nonlocal count
+        nonlocal maxcount
+
+        if node == None:
+            return
+        else:
+
+            inorder(node.left)
+
+            if pre == None:
+                result.append(node.val)
+
+            if pre != None:
+                if pre == node.val:
+                    count += 1
+                else:
+                    count = 1
+
+                if count > maxcount:
+                    result.clear()
+                    result.append(node.val)
+                    maxcount = count
+                elif count == maxcount:
+                    result.append(node.val)
+
+            pre = node.val
+
+            inorder(node.right)
+
+    inorder(root)
+    return result
 ```
