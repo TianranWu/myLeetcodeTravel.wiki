@@ -153,3 +153,34 @@ def findMode(self, root: Optional[TreeNode]) -> List[int]:
     inorder(root)
     return result
 ```
+
+### LC Insert into a BST
+
+dfs内部返回值的统一！！！返回`node`，下面也要返回`node`.
+
+这里dfs每次都只有left或right一边会被更新。
+
+- 走到最底层的那个空节点，便会经历上面的步骤：新建`node`,`return node`。
+- 非最底层，（因为`val > node.val`和`val < node.val`只有一个会被满足），因此，接下来的就直接进行满足条件的支路下的赋值操作，更新`node.right` or `node.left`, 再`return node`。node值被层层的反馈上去，最后return回已经更新完毕的根节点。
+
+```python
+def insertIntoBST(self, root, val):
+        """
+        :type root: TreeNode
+        :type val: int
+        :rtype: TreeNode
+        """
+        
+        def dfs(node):
+            if node == None:
+                node = TreeNode(val = val)
+                return node
+            else:
+                if val > node.val:
+                    node.right = dfs(node.right)
+                if val < node.val:
+                    node.left = dfs(node.left)
+                return node 
+        
+        return dfs(root)
+```
