@@ -25,6 +25,10 @@
         return dp[-1] == target
 ```
 
+### LC1049. Last Stone Weight II
+
+Actually, this problem just asks you to find two sets of the smallest difference.
+
 ## Stock Problems
 
 ### LC309. Best Time to Buy and Sell Stock with Cooldown
