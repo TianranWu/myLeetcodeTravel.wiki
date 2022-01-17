@@ -1,3 +1,12 @@
+### LC55.Jump Game
+
+维护一个`int far`作为此时能到达的最远距离，遍历数组。
+
+- 如果`far < cur_index`说明根本跳不到当前index。直接return False。
+- far更新。
+- 如果`far>max_index`那么直接判定能跳到最后。直接return True。
+
+
 ## 01背包问题
 
 ### LC416 数组分割
