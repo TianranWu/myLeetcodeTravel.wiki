@@ -68,6 +68,13 @@ def findTargetSumWays(self, nums, target):
         
         return dp[-1]
 ```
+
+## 完全背包
+
+每个物品可以多次被放进背包。
+
+只要把01背包内层对背包的循环改成正序即可。
+
 ## Stock Problems
 
 ### LC309. Best Time to Buy and Sell Stock with Cooldown
