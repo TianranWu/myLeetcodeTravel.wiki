@@ -85,11 +85,40 @@ def change(self, amount: int, coins: List[int]) -> int:
         dp[0] = 1
         for i in range(len(coins)):
             for j in range(coins[i],amount+1):
-                dp[j] = dp[j] + dp[j-coins[i]]
+                dp[j] += dp[j-coins[i]]
                 
         return dp[-1]
 ```
 这里的递推公式可以参考LC494的进行理解。也是加和。
+
+
+LC377.Combination Sum IV
+
+Given an array of distinct integers nums and a target integer target, return the number of possible combinations that add up to target.
+
+排列组合问题，和LC518不一样，它是有序的。比如`[1,1,2] = 4`,`[1,2,1] = 4`算两个例子。因此背包里的物品是可以重复放而且可以颠倒顺序的，所以结果要比518多。
+
+```python
+def combinationSum4(self, nums: List[int], target: int) -> int:
+        n = len(nums)
+        dp = [0] * (target +1)
+        dp[0] = 1
+        
+        for j in range(target+1): # Bags out
+            for i in range(n): # items in
+                if j-nums[i]>=0:
+                    dp[j] += dp[j-nums[i]]
+                   
+        return dp[-1]
+```
+
+如果求组合数就是外层for循环遍历物品，内层for遍历背包。
+
+如果求排列数就是外层for遍历背包，内层for循环遍历物品。
+
+如果把遍历nums（物品）放在外循环，遍历target的作为内循环的话，举一个例子：计算dp[4]的时候，结果集只有 {1,3} 这样的集合，不会有{3,1}这样的集合，因为nums遍历放在外层，3只能出现在1后面！
+
+所以本题遍历顺序最终遍历顺序：target（背包）放在外循环，将nums（物品）放在内循环，内循环从前到后遍历。
 
 ## Stock Problems
 
