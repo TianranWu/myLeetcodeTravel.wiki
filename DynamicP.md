@@ -64,16 +64,32 @@ def findTargetSumWays(self, nums, target):
         
         for i in range(len(nums)):
             for j in range(Lsum, nums[i]-1, -1):
-                dp[j] += dp[j - nums[i]]
+                dp[j] += dp[j - nums[i]] # why not max?
         
         return dp[-1]
 ```
+
+这里为啥递推公式不是max呢，是因为，想“装满”一个容量为x的背包，这时候我们有重量为1,2,3的物品，那么只需要看看装满x-1,x-2,x-3的背包分别有多少种方法，加和就可以了！！！这里正是遍历所有物品的重量，相加。
 
 ## 完全背包
 
 每个物品可以多次被放进背包。
 
 只要把01背包内层对背包的循环改成正序即可。
+
+### LC518.Coin Change 2
+
+```python
+def change(self, amount: int, coins: List[int]) -> int:
+        dp = [0] * (amount+1)
+        dp[0] = 1
+        for i in range(len(coins)):
+            for j in range(coins[i],amount+1):
+                dp[j] = dp[j] + dp[j-coins[i]]
+                
+        return dp[-1]
+```
+这里的递推公式可以参考LC494的进行理解。也是加和。
 
 ## Stock Problems
 
