@@ -29,6 +29,32 @@
 
 Actually, this problem just asks you to find two sets of the smallest difference.
 
+### LC494. Target Sum
+
+```python
+def findTargetSumWays(self, nums, target):
+        """
+        :type nums: List[int]
+        :type target: int
+        :rtype: int
+        """
+        
+        Nsum = sum(nums)
+        if abs(target) > Nsum or (Nsum + target) % 2 == 1: return 0
+        Lsum = (target + Nsum) // 2      
+        
+        # to fill a bag, weight is Lsum
+        # How many ways?
+        dp = [0] * (Lsum+1)
+        dp[0] = 1 
+        # why? There is only one way to fill a weight 0 bag: to fill it with 0 thing.
+        
+        for i in range(len(nums)):
+            for j in range(Lsum, nums[i]-1, -1):
+                dp[j] += dp[j - nums[i]]
+        
+        return dp[-1]
+```
 ## Stock Problems
 
 ### LC309. Best Time to Buy and Sell Stock with Cooldown
