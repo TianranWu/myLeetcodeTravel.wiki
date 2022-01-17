@@ -1,6 +1,6 @@
 ## Bag Problems
 
-### LC416
+### LC416 数组分割
 
 给定一个只包含正整数的非空数组。是否可以将这个数组分割成两个子集，使得两个子集的元素和相等。
 
@@ -91,8 +91,7 @@ def change(self, amount: int, coins: List[int]) -> int:
 ```
 这里的递推公式可以参考LC494的进行理解。也是加和。
 
-
-LC377.Combination Sum IV
+### LC377.Combination Sum IV
 
 Given an array of distinct integers nums and a target integer target, return the number of possible combinations that add up to target.
 
