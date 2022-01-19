@@ -128,6 +128,34 @@ def combinationSum4(self, nums: List[int], target: int) -> int:
 
 所以本题遍历顺序最终遍历顺序：target（背包）放在外循环，将nums（物品）放在内循环，内循环从前到后遍历。
 
+### LC139. Word Break
+
+Given a string `s` and a dictionary of strings `wordDict`, return true if s can be segmented into a space-separated sequence of one or more dictionary words.
+
+Note that the same word in the dictionary may be reused multiple times in the segmentation.
+
+Input: s = "catsandog", wordDict = ["cats","dog","sand","and","cat"]
+
+Output: false
+
+```python
+def wordBreak(self, s: str, wordDict: List[str]) -> bool:
+        bagSize = len(s)+1
+        itemSize = len(wordDict)
+        dp = [False] * bagSize
+        dp[0] = True
+        
+        # Permutation instead of combination. knapsack in outer traversal。
+		# Allowed overlapping items，tracersal of knapsack should start with small value。
+        # break when we meet a True at once
+        for j in range(1, bagSize):
+            for i in range(itemSize):
+                if j-len(wordDict[i])>=0 and dp[j-len(wordDict[i])] and wordDict[i]==s[j-len(wordDict[i]):j]:                    
+                    dp[j] = True
+                    break
+        return dp[-1]
+```
+
 ## Stock Problems
 
 ### LC309. Best Time to Buy and Sell Stock with Cooldown
