@@ -58,7 +58,7 @@ def levelOrder(self, root: TreeNode) -> List[List[int]]:
 
 时间复杂度：O(\sqrt(n)n)
 
-[解法见]()
+[背包解法](https://github.com/TianranWu/myLeetcodeTravel/wiki/DynamicP#%E5%AE%8C%E5%85%A8%E5%B9%B3%E6%96%B9%E6%95%B0perfect-squares)
 
 ##### BFS：
 
