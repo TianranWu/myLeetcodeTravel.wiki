@@ -58,6 +58,8 @@ def levelOrder(self, root: TreeNode) -> List[List[int]]:
 
 时间复杂度：O(\sqrt(n)n)
 
+[解法见]()
+
 ##### BFS：
 
 快。把12想成中心节点，进栈，遍历栈，每次处理都使栈内数值减去所有平方数（小于零的放弃），depth+1，更新栈。看减去这个过程中，有无结果为0的。就可以返回depth了。
