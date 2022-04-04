@@ -219,6 +219,12 @@ dp[j] 可以由dp[j - i * i]推出， dp[j - i * i] + 1 便可以凑成dp[j]。
 
 ### LC516. Longest Palindromic Subsequence
     单个字符串的dp，顺序一定要记得i从最大len递降，j从i递增。
+```python
+if s[i] == s[j]:
+    dp[i][j] = dp[i+1][j-1] + 2
+else:
+    dp[i][j] = max(dp[i+1][j], dp[i][j-1])
+```
 
 ### LC664. Strange Printer
 ### LC1035. 不相交的线
