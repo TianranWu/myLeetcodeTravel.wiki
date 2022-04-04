@@ -54,7 +54,7 @@ Hint:
 
 You have to use DP and backtrack. Dp is to remember whether `s[start+1, end-1]` is Palindrome. If it is, then plus a `s[start] == s[end]` you will get another Palindrome. Be careful when the length is `<=2`.
 
-### 491.
+### LC491. Increasing Subsequences
 
 使用Set()去重：
 
@@ -99,8 +99,25 @@ candidates 中的每个数字在每个组合中只能使用一次。
 
 
 ```python
-def bt(index, cur_sum):
-            if cur_sum > target:
+       def bt(index, cur_sum):
+           if cur_sum > target:
+                return
+            
+            if cur_sum == target:
+                reses.append(res[:])
+                return 
+            
+            if index >len(nums):
+                return
+            
+            used = set()
+            for i in range(index,len(nums)):
+                if nums[i] in used:
+                    continue
+                used.add(nums[i])
+                res.append(nums[i])
+                bt(i+1, cur_sum+nums[i])
+                res.pop() if cur_sum > target:
                 return
             
             if cur_sum == target:
