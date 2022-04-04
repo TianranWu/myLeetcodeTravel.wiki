@@ -216,6 +216,16 @@ dp[j] 可以由dp[j - i * i]推出， dp[j - i * i] + 1 便可以凑成dp[j]。
 [[Leetcode](https://leetcode-cn.com/problems/longest-valid-parentheses/)]
 
     dp[i] is the length of the LVP which **ends** with s[i].
+### LC131. Palindrome Partitioning
+
+Given a string s, partition s such that every substring of the partition is a palindrome. Return all possible palindrome partitioning of s.
+
+### LC132. Palindrome Partitioning II
+
+Input: s = "aab", Output: 1
+
+Explanation: The palindrome partitioning ["aa","b"] could be produced using 1 cut.
+
 
 ### LC516. Longest Palindromic Subsequence
     单个字符串的dp，顺序一定要记得i从最大len递降，j从i递增。
