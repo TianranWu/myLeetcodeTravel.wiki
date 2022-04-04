@@ -84,3 +84,38 @@ def backtracking(self, nums: List[int], start_index: int):
             self.backtracking(nums, i+1)
             self.path.pop() 
 ```
+
+### LC40.组合总和II
+
+给定一个数组 candidates 和一个目标数 target ，找出 candidates 中所有可以使数字和为 target 的组合。
+
+candidates 中的每个数字在每个组合中只能使用一次。
+
+说明： 所有数字（包括目标数）都是正整数。 解集不能包含重复的组合。
+
+示例 1: 输入: candidates = [10,1,2,7,6,1,5], target = 8, 所求解集为: [ [1, 7], [1, 2, 5], [2, 6], [1, 1, 6] ]
+
+把所有组合求出来，再用set或者map去重，这么做很容易超时！**所以要在搜索的过程中就去掉重复组合。**
+
+
+```python
+def bt(index, cur_sum):
+            if cur_sum > target:
+                return
+            
+            if cur_sum == target:
+                reses.append(res[:])
+                return 
+            
+            if index >len(nums):
+                return
+            
+            used = set()
+            for i in range(index,len(nums)):
+                if nums[i] in used:
+                    continue
+                used.add(nums[i])
+                res.append(nums[i])
+                bt(i+1, cur_sum+nums[i])
+                res.pop()
+```
