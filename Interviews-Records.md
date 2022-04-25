@@ -1,15 +1,15 @@
-### Avatarin - intern @ JP
+## Avatarin - intern @ JP
 ### 1st VO
 Offerred.
 
 
-### Xiaomi - intern @ JP
+## Xiaomi - intern @ JP
 ### 1st VO
 ### 2nd VO
 Offerred.
 
 
-### Rapyuta Robotics - intern @ JP
+## Rapyuta Robotics - intern @ JP
 ### 1st VO
 ### 2nd VO
 ### 3nd VO
