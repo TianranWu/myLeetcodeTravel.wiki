@@ -1,0 +1,41 @@
+## Indeed - intern @ JP
+### 1st OA @ karat
+### 2nd OA
+#### Coding - hard
+#### Resume
+#### Coding - hard
+#### HR
+
+
+## Shopee @ SGP
+### 1st VO - 90min
+#### Resume
+#### Coding - easy
+
+## Kuaishou [Referred on forum]
+### 1st VO
+#### Resume Deep Dive
+#### Coding
+
+### 2nd VO
+#### Resume Deep Dive
+#### Coding
+
+### 3rd VO
+
+## Meituan [Referred by friedns]
+### 1st OA
+
+## Hulu [Referred on forum]
+### 1st OA
+### 2nd VO
+#### Resume Deep Dive
+#### Mechine Learning Basics
+#### Coding
+
+## NIO [No referral]
+### 1st OA
+
+## TikTok @SGP
+### 1st OA
+
