@@ -55,6 +55,10 @@ Get rejected.
 #### Resume Deep Dive
 #### Mechine Learning Basics
 #### Coding
+### 3rd VO, with lead
+#### BQ
+#### Resume, English
+#### Q&A
 
 
 ## NIO [No referral]
