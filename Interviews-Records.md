@@ -60,6 +60,7 @@ Get rejected.
 #### Resume, English
 #### Q&A
 
+Offered
 
 ## NIO [No referral]
 ### 1st OA
