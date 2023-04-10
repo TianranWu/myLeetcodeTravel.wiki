@@ -46,3 +46,44 @@ else:
     return list1
 ```
 
+### LC143. Reorder List
+
+```python
+class Solution:
+    def reorderList(self, head: Optional[ListNode]) -> None:
+        """
+        Do not return anything, modify head in-place instead.
+        """
+
+        fast = head
+        slow = head
+        while fast and fast.next:
+            fast = fast.next.next
+            slow = slow.next
+        
+        # even nodes: part 1 num = part 2 num + 2
+        # odd nodes: part 1 num = part 2 num + 1
+
+        # reverse second part
+        p2 = slow.next
+        slow.next = None # cut!!!
+        pre = None
+        while p2:
+            nxt = p2.next
+            p2.next = pre
+            pre = p2
+            p2 = nxt
+
+        p1,p2 = head, pre
+        while p1 and p2:
+            nxt1 = p1.next
+            nxt2 = p2.next
+
+            p1.next = p2
+            p2.next = nxt1
+
+            p1 = nxt1
+            p2 = nxt2
+```
+
+
