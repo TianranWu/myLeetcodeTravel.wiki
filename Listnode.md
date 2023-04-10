@@ -1,6 +1,6 @@
 ### 2. Add Two Numbers
 
-```
+```python
 re = ListNode(val=0,next=None)
 r = re
 ```
@@ -16,7 +16,7 @@ That means, `r` always points at the last node, while `re` points at the very be
 
 ### 21. Merge Two Sorted Lists
 Create a dummy node and keep adding the new node to the tail.
-```
+```python
         while list1!=None or list2!=None:
              if list1==None or list1.val > list2.val:
                  head1.next = list2
@@ -29,7 +29,7 @@ Create a dummy node and keep adding the new node to the tail.
 ```
 
 归并法：
-```
+```python
 if list1.val > list2.val:
     list2.next = self.mergeTwoLists(list1, list2.next)
     return list2
