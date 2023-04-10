@@ -1,3 +1,11 @@
+链表的常用技巧：
+
+1. 快慢指针：找环，找中点
+2. 反转链表
+3. Merge two together
+
+
+
 ### 2. Add Two Numbers
 
 ```python
