@@ -50,6 +50,40 @@ Prune Part:
 
 - The newly added number should not be overlapping with the existed number in `result`
 
+### LC93. Restore IP Addresses
+
+```python
+class Solution:
+    def restoreIpAddresses(self, s: str) -> List[str]:
+        res=[]
+        reses = []
+        def backtrack(k, start):
+            if k == 3:
+                left_len = len(s) - start
+                if left_len > 0 and left_len <= 3: 
+                    if left_len >= 2 and s[start] == '0': 
+                        pass
+                    elif left_len == 3 and s[start:] > "255": 
+                        pass
+                    else:
+                        res.append(s[start:])
+                        str_res = '.'.join(res)
+                        reses.append(str_res)
+                        res.pop()
+                return
+
+            for i in range(1,4): # 前三段
+                if start+i>=len(s): continue # 留一个 不取完
+                if i == 3 and s[start:start+i] > "255": continue
+                if i >=2 and s[start] == '0': continue
+
+                res.append(s[start:start+i])
+                backtrack(k+1, start+i)
+                res.pop()
+        backtrack(0,0)
+        return reses
+```
+
 ### LC638. Shopping Offers
 [[Leetcode](https://leetcode.com/submissions/detail/576296561/)] [[My solution](https://github.com/TianranWu/myLeetcodeTravel/blob/main/LC638.%20Shopping%20Offers.py)]
 - n items to sell, each has a `price`. 
