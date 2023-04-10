@@ -20,7 +20,7 @@ while len(stack) != 0:
 ``` python
 def levelOrder(self, root: TreeNode) -> List[List[int]]:
     if root is None:
-        return []
+        return [] # 这里也要注意，对空，特别是第一个空的处理
 
     results = []
 
